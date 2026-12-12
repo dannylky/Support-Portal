@@ -64,14 +64,14 @@ strong.k{color:#1e1b4b}
 <div class="kpi hot"><div class="v">92.6%</div><div class="l">課室顯示類（202 宗中 187 宗）</div></div>
 <div class="kpi hot"><div class="v">64</div><div class="l">房 1 案例 · 佔總數 31.7%</div></div>
 <div class="kpi"><div class="v">12</div><div class="l">單日高峰 · 2026 年 11 月 6 日</div></div>
-<div class="kpi"><div class="v">65.8%</div><div class="l">已關閉（已解決 + 已完成 · 131 宗）</div></div>
-<div class="kpi hot"><div class="v">68</div><div class="l">仍然處理中 · 34.2%</div></div>
+<div class="kpi"><div class="v">66.8%</div><div class="l">已關閉（已解決 + 已完成 · 135 宗）</div></div>
+<div class="kpi hot"><div class="v">67</div><div class="l">仍然處理中 · 33.2%</div></div>
 </div>
 
 <div class="grid2" style="margin-top:16px">
 <section class="card"><h2>📅 每月案例量</h2>
 <div class="chartbox"><canvas id="chMonth"></canvas></div>
-<p>11 月仍然係最大月份：30 日 102 宗（約每日 3.4 宗），對比 10 月成個月 19 宗（約每日 0.6 宗）— 速率升咗接近六倍。12 月（12 月 1–11 日）11 日加咗 22 宗（約每日 2.0 宗），全部屬課室顯示類、全部已解決。9 月（42 宗）係 11 月之前嘅高峰。</p>
+<p>11 月仍然係最大月份：30 日 102 宗（約每日 3.4 宗），對比 10 月成個月 20 宗（約每日 0.6 宗）— 速率升咗接近六倍。12 月（12 月 1–12 日）12 日加咗 24 宗（約每日 2.0 宗），全部屬課室顯示類、全部已解決。9 月（42 宗）係 11 月之前嘅高峰。</p>
 <table><tr><th>月份</th><th class="n">宗數</th><th class="n">涵蓋日數</th><th class="n">每日宗數</th></tr><tr><td>2026 年 8 月（8 月 5 日起）</td><td class="n">14</td><td class="n">27</td><td class="n">0.5</td></tr><tr><td>2026 年 9 月</td><td class="n">42</td><td class="n">30</td><td class="n">1.4</td></tr><tr><td>2026 年 10 月</td><td class="n">20</td><td class="n">31</td><td class="n">0.6</td></tr><tr><td>2026 年 11 月（11 月 1–30 日）</td><td class="n">102</td><td class="n">30</td><td class="n">3.4</td></tr><tr><td>2026 年 12 月（12 月 1–12 日）</td><td class="n">24</td><td class="n">12</td><td class="n">2.0</td></tr></table><p style="margin-top:12px"><strong class="k">最忙嘅單日。</strong>個案量係尖峰式、唔平均：最忙三日加五日並列 6 宗，合共 61 宗（佔全部 202 宗嘅 30.2%）。</p><table><tr><th>日子</th><th class="n">宗數</th><th class="n">佔全部 202 宗</th></tr><tr><td>2026 年 11 月 6 日</td><td class="n">12</td><td class="n">5.9%</td></tr><tr><td>2026 年 11 月 23 日</td><td class="n">10</td><td class="n">5.0%</td></tr>
 <tr><td>2026 年 11 月 26 日</td><td class="n">9</td><td class="n">4.5%</td></tr><tr><td>2026 年 8 月 26 日</td><td class="n">6</td><td class="n">3.0%</td></tr><tr><td>2026 年 9 月 18 日</td><td class="n">6</td><td class="n">3.0%</td></tr><tr><td>2026 年 11 月 11 日</td><td class="n">6</td><td class="n">3.0%</td></tr><tr><td>2026 年 11 月 28 日</td><td class="n">6</td><td class="n">3.0%</td></tr><tr><td>2026 年 12 月 11 日</td><td class="n">6</td><td class="n">3.0%</td></tr></table>
 </section>
@@ -147,7 +147,7 @@ strong.k{color:#1e1b4b}
 const PALETTE = ["#3730a3","#0057ff","#ff4d00","#00a651","#9333ea","#e6007e","#00acc1"];
 if (window.Chart) {
 Chart.defaults.font.family = '"Segoe UI",system-ui,-apple-system,sans-serif';
-new Chart(document.getElementById("chMonth"), {type:"bar", data:{labels:["2026 年 8 月","2026 年 9 月","2026 年 10 月","2026 年 11 月（1–30 日）","2026 年 12 月（1–11 日）"], datasets:[{label:"案例", data:[14,42,20,102,24], backgroundColor:["#3730a3","#3730a3","#3730a3","#ff4d00"]}]}, options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{y:{beginAtZero:true, title:{display:true, text:"宗數"}}}}});
+new Chart(document.getElementById("chMonth"), {type:"bar", data:{labels:["2026 年 8 月","2026 年 9 月","2026 年 10 月","2026 年 11 月（1–30 日）","2026 年 12 月（1–12 日）"], datasets:[{label:"案例", data:[14,42,20,102,24], backgroundColor:["#3730a3","#3730a3","#3730a3","#ff4d00"]}]}, options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{y:{beginAtZero:true, title:{display:true, text:"宗數"}}}}});
 new Chart(document.getElementById("chCat"), {type:"doughnut", data:{labels:["課室 — 顯示","軟件","PC 硬件","系統","用戶指南","用戶培訓","活動支援"], datasets:[{data:[187,5,5,2,1,1,1], backgroundColor:PALETTE}]}, options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{position:"right", labels:{boxWidth:12, font:{size:11.5}}}}}});
 new Chart(document.getElementById("chRoom"), {type:"bar", data:{labels:["房 1","房 2","房 3","房 4","房 5","房 6","房 7","房 8"], datasets:[{label:"案例", data:[64,40,31,18,3,5,12,18], backgroundColor:["#dc2626","#3730a3","#3730a3","#3730a3","#3730a3","#3730a3","#3730a3","#3730a3"]}]}, options:{indexAxis:"y", responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, scales:{x:{beginAtZero:true, title:{display:true, text:"宗數"}}}}});
 new Chart(document.getElementById("chStatus"), {type:"doughnut", data:{labels:["已解決","已完成","處理中","觀察中","開啟","待用戶回覆"], datasets:[{data:[125,10,24,8,28,7], backgroundColor:["#00a651","#00acc1","#ff4d00","#9333ea","#dc2626"]}]}, options:{responsive:true, maintainAspectRatio:false, plugins:{legend:{position:"right", labels:{boxWidth:12, font:{size:11.5}}}}}});
